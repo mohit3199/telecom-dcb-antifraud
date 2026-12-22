@@ -1,0 +1,39 @@
+{
+  "overall": {
+    "flagged": 8181,
+    "precision": 0.943,
+    "recall": 0.931
+  },
+  "click_injection": {
+    "flagged": 2109,
+    "precision": 0.789,
+    "recall": 0.201
+  },
+  "ip_burst": {
+    "flagged": 1611,
+    "precision": 1.0,
+    "recall": 0.195
+  },
+  "msisdn_velocity": {
+    "flagged": 1473,
+    "precision": 0.985,
+    "recall": 0.175
+  },
+  "device_farm": {
+    "flagged": 1655,
+    "precision": 1.0,
+    "recall": 0.2
+  },
+  "night_spike": {
+    "flagged": 1344,
+    "precision": 0.998,
+    "recall": 0.162
+  },
+  "recall_by_fraud_type": {
+    "bot_burst": 0.984,
+    "click_injection": 1.0,
+    "device_farm": 0.999,
+    "msisdn_velocity": 0.885,
+    "night_spike": 0.791
+  }
+}

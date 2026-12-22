@@ -1,0 +1,5 @@
+operator_id,operator_name,country,currency,local_per_usd
+OP_GH1,Ghana Operator A,Ghana,GHS,15.0
+OP_NG1,Nigeria Operator A,Nigeria,NGN,1500.0
+OP_NG2,Nigeria Operator B,Nigeria,NGN,1500.0
+OP_KE1,Kenya Operator A,Kenya,KES,130.0

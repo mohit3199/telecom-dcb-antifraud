@@ -1,0 +1,26 @@
+publisher_id,publisher_name,traffic_source,payout_usd_per_sub,is_risky_ground_truth
+PUB001,Publisher 001,Social,1.18,False
+PUB002,Publisher 002,Affiliate,1.01,True
+PUB003,Publisher 003,Affiliate,0.42,False
+PUB004,Publisher 004,In-App,0.63,False
+PUB005,Publisher 005,Display,1.13,False
+PUB006,Publisher 006,Affiliate,1.04,False
+PUB007,Publisher 007,Affiliate,0.7,False
+PUB008,Publisher 008,Display,0.8,False
+PUB009,Publisher 009,Search,0.36,False
+PUB010,Publisher 010,In-App,0.87,False
+PUB011,Publisher 011,In-App,0.98,True
+PUB012,Publisher 012,Affiliate,1.17,False
+PUB013,Publisher 013,Search,1.1,False
+PUB014,Publisher 014,Affiliate,0.48,False
+PUB015,Publisher 015,Affiliate,0.72,False
+PUB016,Publisher 016,Display,0.44,True
+PUB017,Publisher 017,Social,0.91,False
+PUB018,Publisher 018,In-App,1.17,True
+PUB019,Publisher 019,Affiliate,0.59,False
+PUB020,Publisher 020,In-App,0.72,False
+PUB021,Publisher 021,Search,0.47,False
+PUB022,Publisher 022,Display,0.73,False
+PUB023,Publisher 023,Social,0.5,False
+PUB024,Publisher 024,Display,0.69,False
+PUB025,Publisher 025,Affiliate,1.05,True

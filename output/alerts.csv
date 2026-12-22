@@ -1,0 +1,453 @@
+date,publisher_id,flagged_txns,revenue_at_risk_usd,top_reasons
+2026-11-01,PUB011,112,14.35,"device_farm, ip_burst, click_injection"
+2026-11-01,PUB025,98,15.1,"night_spike, device_farm"
+2026-11-01,PUB018,76,6.55,"ip_burst, msisdn_velocity"
+2026-11-01,PUB016,29,5.25,"click_injection, msisdn_velocity"
+2026-11-01,PUB002,17,3.0,msisdn_velocity
+2026-11-01,PUB005,3,0.75,click_injection
+2026-11-01,PUB012,3,0.8999999999999999,click_injection
+2026-11-01,PUB013,2,0.5,click_injection
+2026-11-01,PUB004,1,0.0,click_injection
+2026-11-01,PUB008,1,0.15,click_injection
+2026-11-01,PUB014,1,0.1,click_injection
+2026-11-01,PUB020,1,0.25,click_injection
+2026-11-01,PUB022,1,0.3,click_injection
+2026-11-01,PUB023,1,0.25,click_injection
+2026-11-02,PUB002,100,7.6499999999999995,"ip_burst, msisdn_velocity"
+2026-11-02,PUB018,83,9.8,"device_farm, ip_burst"
+2026-11-02,PUB025,31,3.8000000000000003,device_farm
+2026-11-02,PUB011,27,1.95,msisdn_velocity
+2026-11-02,PUB016,9,1.05,msisdn_velocity
+2026-11-02,PUB006,3,0.55,click_injection
+2026-11-02,PUB023,2,0.25,click_injection
+2026-11-02,PUB003,1,0.15,click_injection
+2026-11-02,PUB007,1,0.15,click_injection
+2026-11-02,PUB009,1,0.1,click_injection
+2026-11-02,PUB012,1,0.1,click_injection
+2026-11-02,PUB017,1,0.1,click_injection
+2026-11-02,PUB019,1,0.2,click_injection
+2026-11-02,PUB021,1,0.35,click_injection
+2026-11-02,PUB022,1,0.15,click_injection
+2026-11-03,PUB016,63,11.65,"device_farm, msisdn_velocity"
+2026-11-03,PUB011,53,7.75,"night_spike, click_injection"
+2026-11-03,PUB018,51,6.0,"device_farm, msisdn_velocity"
+2026-11-03,PUB002,44,5.9,"device_farm, msisdn_velocity"
+2026-11-03,PUB025,40,3.6,night_spike
+2026-11-03,PUB017,4,0.65,"click_injection, msisdn_velocity"
+2026-11-03,PUB005,3,0.15,click_injection
+2026-11-03,PUB008,3,0.45,click_injection
+2026-11-03,PUB004,2,0.4,click_injection
+2026-11-03,PUB007,2,0.35,click_injection
+2026-11-03,PUB012,2,0.4,click_injection
+2026-11-03,PUB015,2,0.35,click_injection
+2026-11-03,PUB021,2,0.35,click_injection
+2026-11-03,PUB003,1,0.0,click_injection
+2026-11-03,PUB006,1,0.0,click_injection
+2026-11-03,PUB010,1,0.2,click_injection
+2026-11-03,PUB013,1,0.3,click_injection
+2026-11-03,PUB019,1,0.25,click_injection
+2026-11-03,PUB020,1,0.35,click_injection
+2026-11-04,PUB002,123,14.95,"ip_burst, device_farm, click_injection"
+2026-11-04,PUB025,58,7.0,night_spike
+2026-11-04,PUB011,52,6.7,"device_farm, msisdn_velocity"
+2026-11-04,PUB018,36,5.35,"device_farm, msisdn_velocity"
+2026-11-04,PUB016,8,1.4,"msisdn_velocity, click_injection"
+2026-11-04,PUB009,4,0.75,click_injection
+2026-11-04,PUB015,2,0.15,click_injection
+2026-11-04,PUB019,2,0.1,click_injection
+2026-11-04,PUB003,1,0.35,click_injection
+2026-11-04,PUB005,1,0.25,click_injection
+2026-11-04,PUB006,1,0.0,click_injection
+2026-11-04,PUB007,1,0.35,click_injection
+2026-11-04,PUB012,1,0.2,click_injection
+2026-11-04,PUB013,1,0.15,click_injection
+2026-11-04,PUB017,1,0.3,click_injection
+2026-11-04,PUB022,1,0.35,click_injection
+2026-11-04,PUB024,1,0.1,click_injection
+2026-11-05,PUB018,119,14.65,"click_injection, msisdn_velocity, device_farm"
+2026-11-05,PUB025,78,11.6,"ip_burst, device_farm"
+2026-11-05,PUB002,55,7.55,"click_injection, msisdn_velocity"
+2026-11-05,PUB011,26,3.65,msisdn_velocity
+2026-11-05,PUB016,13,0.6000000000000001,msisdn_velocity
+2026-11-05,PUB014,3,0.6,click_injection
+2026-11-05,PUB007,2,0.5,"msisdn_velocity, click_injection"
+2026-11-05,PUB021,2,0.15,click_injection
+2026-11-05,PUB001,1,0.0,click_injection
+2026-11-05,PUB003,1,0.3,click_injection
+2026-11-05,PUB004,1,0.3,click_injection
+2026-11-05,PUB005,1,0.35,click_injection
+2026-11-05,PUB006,1,0.0,click_injection
+2026-11-05,PUB009,1,0.0,msisdn_velocity
+2026-11-05,PUB013,1,0.15,click_injection
+2026-11-05,PUB017,1,0.35,click_injection
+2026-11-05,PUB020,1,0.0,click_injection
+2026-11-06,PUB011,97,13.549999999999999,"night_spike, ip_burst, click_injection"
+2026-11-06,PUB018,66,5.2,"ip_burst, click_injection, msisdn_velocity"
+2026-11-06,PUB025,60,5.15,"ip_burst, msisdn_velocity"
+2026-11-06,PUB016,53,8.299999999999999,"click_injection, msisdn_velocity"
+2026-11-06,PUB002,8,0.85,msisdn_velocity
+2026-11-06,PUB014,2,0.7,click_injection
+2026-11-06,PUB020,2,0.30000000000000004,click_injection
+2026-11-06,PUB001,1,0.0,click_injection
+2026-11-06,PUB003,1,0.15,click_injection
+2026-11-06,PUB004,1,0.3,click_injection
+2026-11-06,PUB010,1,0.25,click_injection
+2026-11-06,PUB012,1,0.35,click_injection
+2026-11-06,PUB013,1,0.25,click_injection
+2026-11-06,PUB023,1,0.1,click_injection
+2026-11-07,PUB025,115,16.25,"click_injection, msisdn_velocity, ip_burst"
+2026-11-07,PUB011,75,10.65,"device_farm, msisdn_velocity"
+2026-11-07,PUB002,63,7.45,"msisdn_velocity, click_injection"
+2026-11-07,PUB018,28,3.35,msisdn_velocity
+2026-11-07,PUB016,20,1.05,device_farm
+2026-11-07,PUB015,4,0.6,click_injection
+2026-11-07,PUB023,3,0.6,click_injection
+2026-11-07,PUB003,2,0.5,click_injection
+2026-11-07,PUB007,2,0.5,click_injection
+2026-11-07,PUB008,2,0.15,click_injection
+2026-11-07,PUB009,2,0.0,click_injection
+2026-11-07,PUB019,2,0.3,click_injection
+2026-11-07,PUB020,2,0.6499999999999999,click_injection
+2026-11-07,PUB024,2,0.7,click_injection
+2026-11-07,PUB004,1,0.1,msisdn_velocity
+2026-11-07,PUB010,1,0.1,msisdn_velocity
+2026-11-07,PUB013,1,0.1,click_injection
+2026-11-07,PUB017,1,0.1,msisdn_velocity
+2026-11-07,PUB021,1,0.1,click_injection
+2026-11-07,PUB022,1,0.2,click_injection
+2026-11-08,PUB016,97,7.6499999999999995,"device_farm, msisdn_velocity"
+2026-11-08,PUB018,82,13.25,"click_injection, device_farm, msisdn_velocity"
+2026-11-08,PUB011,57,9.649999999999999,device_farm
+2026-11-08,PUB002,13,1.85,msisdn_velocity
+2026-11-08,PUB025,12,1.1500000000000001,msisdn_velocity
+2026-11-08,PUB004,2,0.30000000000000004,click_injection
+2026-11-08,PUB013,2,0.15,click_injection
+2026-11-08,PUB019,2,0.30000000000000004,click_injection
+2026-11-08,PUB021,2,0.6499999999999999,click_injection
+2026-11-08,PUB024,2,0.15,click_injection
+2026-11-08,PUB001,1,0.1,click_injection
+2026-11-08,PUB007,1,0.0,click_injection
+2026-11-08,PUB008,1,0.0,click_injection
+2026-11-08,PUB012,1,0.0,click_injection
+2026-11-08,PUB014,1,0.1,click_injection
+2026-11-08,PUB015,1,0.35,click_injection
+2026-11-08,PUB023,1,0.25,click_injection
+2026-11-09,PUB002,117,15.55,"ip_burst, device_farm, click_injection"
+2026-11-09,PUB016,88,12.85,"night_spike, ip_burst, msisdn_velocity"
+2026-11-09,PUB011,48,9.049999999999999,"click_injection, msisdn_velocity"
+2026-11-09,PUB018,46,2.1,click_injection
+2026-11-09,PUB025,18,2.15,"msisdn_velocity, click_injection"
+2026-11-09,PUB006,3,0.65,click_injection
+2026-11-09,PUB021,2,0.44999999999999996,click_injection
+2026-11-09,PUB007,1,0.15,click_injection
+2026-11-09,PUB008,1,0.0,click_injection
+2026-11-09,PUB009,1,0.35,click_injection
+2026-11-09,PUB012,1,0.1,click_injection
+2026-11-09,PUB019,1,0.2,click_injection
+2026-11-09,PUB024,1,0.25,click_injection
+2026-11-10,PUB018,72,8.75,"click_injection, msisdn_velocity"
+2026-11-10,PUB011,26,1.4000000000000001,ip_burst
+2026-11-10,PUB025,18,1.0,device_farm
+2026-11-10,PUB014,2,0.3,click_injection
+2026-11-10,PUB005,1,0.0,click_injection
+2026-11-10,PUB008,1,0.35,click_injection
+2026-11-10,PUB010,1,0.2,click_injection
+2026-11-11,PUB011,56,3.95,"night_spike, ip_burst, msisdn_velocity"
+2026-11-11,PUB016,48,3.2,"device_farm, msisdn_velocity, click_injection"
+2026-11-11,PUB025,44,3.5,"device_farm, click_injection"
+2026-11-11,PUB002,22,4.25,msisdn_velocity
+2026-11-11,PUB018,19,1.7999999999999998,"ip_burst, msisdn_velocity"
+2026-11-11,PUB019,2,0.6499999999999999,click_injection
+2026-11-11,PUB001,1,0.35,click_injection
+2026-11-11,PUB003,1,0.2,click_injection
+2026-11-11,PUB006,1,0.25,click_injection
+2026-11-11,PUB009,1,0.2,click_injection
+2026-11-11,PUB012,1,0.2,click_injection
+2026-11-11,PUB015,1,0.1,click_injection
+2026-11-11,PUB017,1,0.35,click_injection
+2026-11-11,PUB020,1,0.0,click_injection
+2026-11-11,PUB021,1,0.3,click_injection
+2026-11-12,PUB018,85,6.3,"click_injection, night_spike"
+2026-11-12,PUB016,75,9.25,"night_spike, ip_burst, click_injection"
+2026-11-12,PUB002,64,11.35,"ip_burst, msisdn_velocity"
+2026-11-12,PUB011,33,4.3,"click_injection, msisdn_velocity"
+2026-11-12,PUB025,30,4.65,msisdn_velocity
+2026-11-12,PUB014,3,0.44999999999999996,"click_injection, msisdn_velocity"
+2026-11-12,PUB006,2,0.5,click_injection
+2026-11-12,PUB003,1,0.0,click_injection
+2026-11-12,PUB004,1,0.35,click_injection
+2026-11-12,PUB005,1,0.3,click_injection
+2026-11-12,PUB008,1,0.25,click_injection
+2026-11-12,PUB010,1,0.0,click_injection
+2026-11-12,PUB015,1,0.3,click_injection
+2026-11-12,PUB017,1,0.3,msisdn_velocity
+2026-11-12,PUB020,1,0.15,click_injection
+2026-11-12,PUB024,1,0.1,click_injection
+2026-11-13,PUB018,174,25.45,"ip_burst, click_injection, night_spike"
+2026-11-13,PUB025,73,6.05,"click_injection, device_farm, msisdn_velocity"
+2026-11-13,PUB011,63,5.6,"night_spike, msisdn_velocity"
+2026-11-13,PUB002,21,1.4000000000000001,ip_burst
+2026-11-13,PUB016,13,1.65,msisdn_velocity
+2026-11-13,PUB007,2,0.15,click_injection
+2026-11-13,PUB020,2,0.45,click_injection
+2026-11-13,PUB021,2,0.45,click_injection
+2026-11-13,PUB023,2,0.4,click_injection
+2026-11-13,PUB004,1,0.35,click_injection
+2026-11-13,PUB009,1,0.35,click_injection
+2026-11-13,PUB010,1,0.2,click_injection
+2026-11-13,PUB019,1,0.35,click_injection
+2026-11-13,PUB024,1,0.25,click_injection
+2026-11-14,PUB016,118,17.25,"device_farm, click_injection, ip_burst"
+2026-11-14,PUB025,97,18.849999999999998,"ip_burst, click_injection"
+2026-11-14,PUB011,29,5.25,night_spike
+2026-11-14,PUB018,23,1.95,"click_injection, msisdn_velocity"
+2026-11-14,PUB001,2,0.44999999999999996,click_injection
+2026-11-14,PUB013,2,0.6499999999999999,click_injection
+2026-11-14,PUB019,2,0.3,click_injection
+2026-11-14,PUB024,2,0.35,click_injection
+2026-11-14,PUB003,1,0.35,click_injection
+2026-11-14,PUB010,1,0.35,click_injection
+2026-11-14,PUB021,1,0.0,click_injection
+2026-11-15,PUB025,103,6.4,"night_spike, ip_burst"
+2026-11-15,PUB011,74,10.899999999999999,"device_farm, click_injection, msisdn_velocity"
+2026-11-15,PUB016,37,2.65,"click_injection, msisdn_velocity"
+2026-11-15,PUB002,22,2.8000000000000003,click_injection
+2026-11-15,PUB018,6,1.3,msisdn_velocity
+2026-11-15,PUB012,4,1.05,"click_injection, msisdn_velocity"
+2026-11-15,PUB020,2,0.3,click_injection
+2026-11-15,PUB024,2,0.3,click_injection
+2026-11-15,PUB001,1,0.15,click_injection
+2026-11-15,PUB004,1,0.2,click_injection
+2026-11-15,PUB006,1,0.35,click_injection
+2026-11-15,PUB007,1,0.3,click_injection
+2026-11-15,PUB008,1,0.0,click_injection
+2026-11-15,PUB013,1,0.35,click_injection
+2026-11-15,PUB014,1,0.0,click_injection
+2026-11-15,PUB017,1,0.25,click_injection
+2026-11-15,PUB019,1,0.0,click_injection
+2026-11-15,PUB022,1,0.25,click_injection
+2026-11-16,PUB018,96,11.4,"ip_burst, device_farm, msisdn_velocity"
+2026-11-16,PUB002,72,6.0,"click_injection, msisdn_velocity"
+2026-11-16,PUB025,58,7.1499999999999995,"device_farm, msisdn_velocity"
+2026-11-16,PUB016,35,7.949999999999999,"click_injection, msisdn_velocity"
+2026-11-16,PUB011,8,0.8,msisdn_velocity
+2026-11-16,PUB005,3,0.75,click_injection
+2026-11-16,PUB008,2,0.55,click_injection
+2026-11-16,PUB022,2,0.25,click_injection
+2026-11-16,PUB001,1,0.0,click_injection
+2026-11-16,PUB003,1,0.1,click_injection
+2026-11-16,PUB006,1,0.0,click_injection
+2026-11-16,PUB009,1,0.35,msisdn_velocity
+2026-11-16,PUB012,1,0.25,click_injection
+2026-11-16,PUB013,1,0.0,click_injection
+2026-11-16,PUB015,1,0.35,click_injection
+2026-11-16,PUB017,1,0.1,click_injection
+2026-11-17,PUB002,87,11.299999999999999,"ip_burst, msisdn_velocity, click_injection"
+2026-11-17,PUB018,65,12.299999999999999,"night_spike, device_farm, msisdn_velocity"
+2026-11-17,PUB016,16,2.55,msisdn_velocity
+2026-11-17,PUB025,12,1.6,msisdn_velocity
+2026-11-17,PUB020,4,0.65,click_injection
+2026-11-17,PUB014,3,0.45,click_injection
+2026-11-17,PUB003,2,0.1,"click_injection, msisdn_velocity"
+2026-11-17,PUB005,2,0.4,click_injection
+2026-11-17,PUB017,2,0.2,click_injection
+2026-11-17,PUB024,2,0.1,click_injection
+2026-11-17,PUB001,1,0.3,click_injection
+2026-11-17,PUB006,1,0.1,click_injection
+2026-11-17,PUB007,1,0.25,click_injection
+2026-11-17,PUB008,1,0.15,click_injection
+2026-11-17,PUB009,1,0.3,click_injection
+2026-11-17,PUB012,1,0.0,click_injection
+2026-11-18,PUB018,60,9.35,"click_injection, msisdn_velocity"
+2026-11-18,PUB011,38,6.3,"ip_burst, msisdn_velocity"
+2026-11-18,PUB016,34,5.1499999999999995,"device_farm, msisdn_velocity"
+2026-11-18,PUB002,27,1.6,device_farm
+2026-11-18,PUB025,27,4.3999999999999995,msisdn_velocity
+2026-11-18,PUB008,3,0.8999999999999999,click_injection
+2026-11-18,PUB009,2,0.45,click_injection
+2026-11-18,PUB014,2,0.0,click_injection
+2026-11-18,PUB003,1,0.0,click_injection
+2026-11-18,PUB004,1,0.35,click_injection
+2026-11-18,PUB007,1,0.3,click_injection
+2026-11-18,PUB012,1,0.2,click_injection
+2026-11-18,PUB013,1,0.1,click_injection
+2026-11-18,PUB015,1,0.0,msisdn_velocity
+2026-11-18,PUB020,1,0.2,click_injection
+2026-11-18,PUB021,1,0.2,click_injection
+2026-11-19,PUB016,103,14.049999999999999,night_spike
+2026-11-19,PUB025,93,16.15,"click_injection, ip_burst"
+2026-11-19,PUB018,43,2.8,"msisdn_velocity, click_injection"
+2026-11-19,PUB002,22,1.9,"device_farm, msisdn_velocity"
+2026-11-19,PUB014,3,0.6,click_injection
+2026-11-19,PUB012,2,0.55,click_injection
+2026-11-19,PUB007,1,0.25,click_injection
+2026-11-19,PUB008,1,0.0,click_injection
+2026-11-19,PUB010,1,0.0,click_injection
+2026-11-19,PUB021,1,0.35,click_injection
+2026-11-19,PUB022,1,0.35,click_injection
+2026-11-19,PUB023,1,0.2,click_injection
+2026-11-19,PUB024,1,0.1,click_injection
+2026-11-20,PUB011,80,9.649999999999999,"ip_burst, device_farm"
+2026-11-20,PUB016,50,8.65,"ip_burst, msisdn_velocity"
+2026-11-20,PUB025,43,5.05,"msisdn_velocity, click_injection"
+2026-11-20,PUB018,38,7.55,"click_injection, msisdn_velocity"
+2026-11-20,PUB002,27,5.949999999999999,night_spike
+2026-11-20,PUB003,2,0.5,click_injection
+2026-11-20,PUB005,2,0.2,click_injection
+2026-11-20,PUB007,2,0.5,click_injection
+2026-11-20,PUB022,2,0.35,click_injection
+2026-11-20,PUB004,1,0.1,click_injection
+2026-11-20,PUB008,1,0.0,click_injection
+2026-11-20,PUB009,1,0.25,click_injection
+2026-11-20,PUB012,1,0.3,click_injection
+2026-11-20,PUB013,1,0.15,click_injection
+2026-11-20,PUB015,1,0.3,click_injection
+2026-11-20,PUB023,1,0.3,click_injection
+2026-11-21,PUB016,155,25.799999999999997,"click_injection, night_spike"
+2026-11-21,PUB025,50,5.8,click_injection
+2026-11-21,PUB011,22,3.1,msisdn_velocity
+2026-11-21,PUB018,17,2.75,msisdn_velocity
+2026-11-21,PUB002,15,0.4,click_injection
+2026-11-21,PUB009,3,0.55,click_injection
+2026-11-21,PUB013,3,0.1,click_injection
+2026-11-21,PUB012,2,0.7,click_injection
+2026-11-21,PUB023,2,0.35,click_injection
+2026-11-21,PUB005,1,0.2,click_injection
+2026-11-21,PUB006,1,0.15,click_injection
+2026-11-21,PUB008,1,0.35,click_injection
+2026-11-21,PUB020,1,0.0,click_injection
+2026-11-21,PUB024,1,0.2,click_injection
+2026-11-22,PUB018,146,16.9,"ip_burst, night_spike, msisdn_velocity"
+2026-11-22,PUB016,67,7.05,"ip_burst, msisdn_velocity"
+2026-11-22,PUB011,50,4.35,"click_injection, msisdn_velocity"
+2026-11-22,PUB025,48,8.75,device_farm
+2026-11-22,PUB002,46,7.449999999999999,"click_injection, msisdn_velocity"
+2026-11-22,PUB006,3,0.6,click_injection
+2026-11-22,PUB017,3,0.35,click_injection
+2026-11-22,PUB019,2,0.35,click_injection
+2026-11-22,PUB021,2,0.4,click_injection
+2026-11-22,PUB001,1,0.2,click_injection
+2026-11-22,PUB003,1,0.3,click_injection
+2026-11-22,PUB004,1,0.1,click_injection
+2026-11-22,PUB005,1,0.2,click_injection
+2026-11-22,PUB007,1,0.25,click_injection
+2026-11-22,PUB009,1,0.0,click_injection
+2026-11-22,PUB015,1,0.3,click_injection
+2026-11-22,PUB024,1,0.2,click_injection
+2026-11-23,PUB016,64,8.3,"night_spike, msisdn_velocity"
+2026-11-23,PUB018,48,3.0,night_spike
+2026-11-23,PUB025,40,7.199999999999999,click_injection
+2026-11-23,PUB002,31,4.7,msisdn_velocity
+2026-11-23,PUB011,6,0.3,msisdn_velocity
+2026-11-23,PUB005,3,0.4,click_injection
+2026-11-23,PUB017,3,0.7,click_injection
+2026-11-23,PUB019,2,0.35,click_injection
+2026-11-23,PUB001,1,0.0,click_injection
+2026-11-23,PUB006,1,0.15,click_injection
+2026-11-23,PUB007,1,0.25,click_injection
+2026-11-23,PUB009,1,0.0,click_injection
+2026-11-23,PUB012,1,0.3,click_injection
+2026-11-23,PUB014,1,0.2,click_injection
+2026-11-23,PUB022,1,0.1,click_injection
+2026-11-24,PUB002,84,8.4,"night_spike, msisdn_velocity"
+2026-11-24,PUB011,83,12.4,"device_farm, click_injection"
+2026-11-24,PUB018,43,3.8,"click_injection, msisdn_velocity"
+2026-11-24,PUB021,3,0.55,click_injection
+2026-11-24,PUB023,3,0.8,click_injection
+2026-11-24,PUB007,2,0.5,click_injection
+2026-11-24,PUB010,2,0.3,click_injection
+2026-11-24,PUB003,1,0.25,click_injection
+2026-11-24,PUB004,1,0.25,click_injection
+2026-11-24,PUB008,1,0.35,msisdn_velocity
+2026-11-24,PUB009,1,0.2,click_injection
+2026-11-24,PUB012,1,0.2,click_injection
+2026-11-24,PUB013,1,0.2,click_injection
+2026-11-24,PUB015,1,0.0,click_injection
+2026-11-24,PUB017,1,0.25,click_injection
+2026-11-24,PUB024,1,0.0,click_injection
+2026-11-24,PUB025,1,0.15,click_injection
+2026-11-25,PUB016,111,17.2,"night_spike, msisdn_velocity"
+2026-11-25,PUB002,79,9.65,"device_farm, night_spike, msisdn_velocity"
+2026-11-25,PUB018,52,5.3,"device_farm, msisdn_velocity"
+2026-11-25,PUB025,24,3.3,msisdn_velocity
+2026-11-25,PUB011,5,0.7,msisdn_velocity
+2026-11-25,PUB012,2,0.5,click_injection
+2026-11-25,PUB024,2,0.25,"msisdn_velocity, click_injection"
+2026-11-25,PUB003,1,0.2,click_injection
+2026-11-25,PUB021,1,0.2,click_injection
+2026-11-26,PUB018,59,7.9,"night_spike, msisdn_velocity"
+2026-11-26,PUB025,51,4.35,ip_burst
+2026-11-26,PUB016,8,0.8,msisdn_velocity
+2026-11-26,PUB011,5,0.6499999999999999,msisdn_velocity
+2026-11-26,PUB001,4,0.5,click_injection
+2026-11-26,PUB013,2,0.5,click_injection
+2026-11-26,PUB004,1,0.1,click_injection
+2026-11-26,PUB008,1,0.0,click_injection
+2026-11-26,PUB010,1,0.3,click_injection
+2026-11-26,PUB012,1,0.0,click_injection
+2026-11-26,PUB014,1,0.25,click_injection
+2026-11-26,PUB015,1,0.25,click_injection
+2026-11-26,PUB022,1,0.15,click_injection
+2026-11-27,PUB018,87,13.649999999999999,"msisdn_velocity, device_farm"
+2026-11-27,PUB016,45,6.25,ip_burst
+2026-11-27,PUB002,37,4.0,ip_burst
+2026-11-27,PUB025,33,2.6999999999999997,click_injection
+2026-11-27,PUB004,1,0.3,msisdn_velocity
+2026-11-27,PUB007,1,0.2,msisdn_velocity
+2026-11-27,PUB008,1,0.35,click_injection
+2026-11-27,PUB013,1,0.35,click_injection
+2026-11-27,PUB017,1,0.15,msisdn_velocity
+2026-11-27,PUB020,1,0.35,click_injection
+2026-11-27,PUB021,1,0.25,click_injection
+2026-11-27,PUB024,1,0.3,click_injection
+2026-11-28,PUB025,161,19.55,"night_spike, device_farm, ip_burst"
+2026-11-28,PUB018,83,7.05,"device_farm, msisdn_velocity"
+2026-11-28,PUB016,54,7.5,device_farm
+2026-11-28,PUB011,42,3.4499999999999997,device_farm
+2026-11-28,PUB002,8,2.1999999999999997,"msisdn_velocity, click_injection"
+2026-11-28,PUB004,2,0.35,click_injection
+2026-11-28,PUB013,2,0.44999999999999996,click_injection
+2026-11-28,PUB022,2,0.0,click_injection
+2026-11-28,PUB023,2,0.55,click_injection
+2026-11-28,PUB001,1,0.25,click_injection
+2026-11-28,PUB003,1,0.25,click_injection
+2026-11-28,PUB005,1,0.3,msisdn_velocity
+2026-11-28,PUB007,1,0.3,click_injection
+2026-11-28,PUB012,1,0.15,click_injection
+2026-11-28,PUB014,1,0.15,click_injection
+2026-11-28,PUB020,1,0.25,click_injection
+2026-11-28,PUB021,1,0.2,click_injection
+2026-11-29,PUB011,114,14.75,"night_spike, device_farm, msisdn_velocity"
+2026-11-29,PUB018,93,4.9,"ip_burst, device_farm, msisdn_velocity"
+2026-11-29,PUB025,87,12.4,"click_injection, msisdn_velocity"
+2026-11-29,PUB016,17,1.6,msisdn_velocity
+2026-11-29,PUB007,2,0.35,click_injection
+2026-11-29,PUB017,2,0.30000000000000004,click_injection
+2026-11-29,PUB002,1,0.25,click_injection
+2026-11-29,PUB005,1,0.0,click_injection
+2026-11-29,PUB006,1,0.25,click_injection
+2026-11-29,PUB008,1,0.15,click_injection
+2026-11-29,PUB009,1,0.25,click_injection
+2026-11-29,PUB010,1,0.1,msisdn_velocity
+2026-11-29,PUB015,1,0.3,click_injection
+2026-11-29,PUB019,1,0.15,click_injection
+2026-11-30,PUB016,116,21.2,"ip_burst, click_injection, device_farm"
+2026-11-30,PUB025,58,7.8999999999999995,"click_injection, msisdn_velocity, ip_burst"
+2026-11-30,PUB002,54,9.7,"ip_burst, msisdn_velocity, click_injection"
+2026-11-30,PUB018,48,6.35,"device_farm, msisdn_velocity"
+2026-11-30,PUB011,14,1.3,"msisdn_velocity, click_injection"
+2026-11-30,PUB005,4,1.05,"click_injection, msisdn_velocity"
+2026-11-30,PUB001,3,0.6,click_injection
+2026-11-30,PUB009,3,0.1,click_injection
+2026-11-30,PUB006,2,0.6499999999999999,click_injection
+2026-11-30,PUB010,2,0.55,click_injection
+2026-11-30,PUB014,2,0.5,click_injection
+2026-11-30,PUB004,1,0.35,click_injection
+2026-11-30,PUB012,1,0.35,click_injection
+2026-11-30,PUB013,1,0.2,click_injection
+2026-11-30,PUB015,1,0.3,click_injection
+2026-11-30,PUB019,1,0.15,click_injection
+2026-11-30,PUB024,1,0.35,click_injection
+2026-12-01,PUB011,16,1.4,msisdn_velocity
+2026-12-01,PUB002,9,1.45,msisdn_velocity
+2026-12-01,PUB018,6,1.2,msisdn_velocity

@@ -1,0 +1,7 @@
+service_id,service_name,category,price_usd
+SVC01,GameZone Daily,Games,0.2
+SVC02,Football Alerts,Sports,0.15
+SVC03,Faith Quotes,Lifestyle,0.1
+SVC04,Music Box,Music,0.25
+SVC05,Learn English,Education,0.3
+SVC06,Video Clips Plus,Video,0.35
