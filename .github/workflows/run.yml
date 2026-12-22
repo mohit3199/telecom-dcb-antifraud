@@ -1,0 +1,29 @@
+name: Run project
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install pandas numpy scikit-learn
+      - name: Generate synthetic DCB data
+        run: python generate_data.py
+      - name: Detect fraud
+        run: python detect_fraud.py
+      - name: Show results
+        run: cat output/metrics.json
+      - name: Save outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: outputs
+          path: |
+            output/
+            logs/
