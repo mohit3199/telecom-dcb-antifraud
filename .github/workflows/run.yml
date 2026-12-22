@@ -20,10 +20,13 @@ jobs:
         run: python detect_fraud.py
       - name: Show results
         run: cat output/metrics.json
+      - name: Build web dashboard
+        run: python build_dashboard.py
       - name: Save outputs
         uses: actions/upload-artifact@v4
         with:
           name: outputs
           path: |
             output/
+            docs/
             logs/
